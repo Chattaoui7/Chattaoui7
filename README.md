@@ -35,7 +35,12 @@
 ![Robot Framework](https://img.shields.io/badge/Robot%20Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
+![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenEmbedded](https://img.shields.io/badge/OpenEmbedded-394B59?style=for-the-badge)
+![Buildroot](https://img.shields.io/badge/Buildroot-2A4D69?style=for-the-badge)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge)
 </div>
 
 ---
@@ -53,19 +58,6 @@ A reusable CI workflow for building and testing embedded firmware in Renode, wit
 A real-time control project comparing FreeRTOS and Zephyr, including task scheduling, timing analysis and safe behavior when faults occur.
 
 **C · FreeRTOS · Zephyr · I²C · PWM**
-
-#### Embedded Linux with Yocto
-
-Built a customized embedded Linux image for STM32MP1 and developed an I²C temperature-sensor driver.
-
-**C · Yocto · Linux Kernel · Device Tree · STM32MP1**
-
-#### IoT Product Test Automation
-
-Developed an automated functional test bench for IoT products during my internship at Nexelec. The solution ran 172 tests per product and reduced manual testing time by 55%.
-
-**Python · Robot Framework · Jenkins · Linux**
-
 ---
 
 ### GitHub activity
