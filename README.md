@@ -58,6 +58,7 @@ A reusable CI workflow for building and testing embedded firmware in Renode, wit
 A real-time control project comparing FreeRTOS and Zephyr, including task scheduling, timing analysis and safe behavior when faults occur.
 
 **C · FreeRTOS · Zephyr · I²C · PWM**
+
 ---
 
 ### GitHub activity
