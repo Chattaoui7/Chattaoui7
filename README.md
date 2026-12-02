@@ -17,12 +17,7 @@
 
 ### About me
 
-I am a junior embedded systems engineer with a background in complex systems and embedded software. During my internship at Nexelec, I worked on automated testing and validation for IoT products, helping reduce manual testing time by 55%. I enjoy building reliable systems and turning ideas into practical projects.
-
-- 🎓 Master 2 in Complex Systems Engineering, INSA Rennes
-- 💼 Internship experience in IoT product test and validation
-- 🔭 Interested in R&D opportunities in industry, IoT and robotics
-- 🌱 Currently building projects in embedded Linux and real-time systems
+🚀 I am a junior embedded systems engineer with a background in complex systems and embedded software. I have contributed to a range of projects and enjoy designing reliable systems and turning ideas into practical solutions 💪 . I am interested in robotics 🤖 , automation, and applying AI to embedded systems. I am also fascinated by space computing and the technologies used to explore planets and galaxies 💫 .
 
 ---
 
